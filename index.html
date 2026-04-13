@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<title>Laboratorio Precision | Precisión Clínica para tu Salud</title>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+		rel="stylesheet" />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+		rel="stylesheet" />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+		rel="stylesheet" />
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					"colors": {
+						"primary": "#00478d",
+						"on-secondary": "#ffffff",
+						"surface-container-lowest": "#ffffff",
+						"on-surface-variant": "#424752",
+						"tertiary-fixed": "#d4e6e5",
+						"outline": "#727783",
+						"inverse-on-surface": "#eff1f3",
+						"error-container": "#ffdad6",
+						"tertiary-fixed-dim": "#b8cac9",
+						"on-tertiary-fixed": "#0e1e1e",
+						"on-tertiary-container": "#cbdddc",
+						"on-background": "#191c1e",
+						"primary-fixed": "#d6e3ff",
+						"on-secondary-container": "#006f66",
+						"on-secondary-fixed-variant": "#005049",
+						"primary-fixed-dim": "#a9c7ff",
+						"error": "#ba1a1a",
+						"on-primary-container": "#c8daff",
+						"on-secondary-fixed": "#00201d",
+						"inverse-surface": "#2d3133",
+						"on-error-container": "#93000a",
+						"outline-variant": "#c2c6d4",
+						"surface-container-high": "#e6e8ea",
+						"primary-container": "#005eb8",
+						"background": "#f7f9fb",
+						"on-primary-fixed": "#001b3d",
+						"secondary-container": "#79f4e5",
+						"surface": "#f7f9fb",
+						"on-error": "#ffffff",
+						"inverse-primary": "#a9c7ff",
+						"surface-container": "#eceef0",
+						"surface-variant": "#e0e3e5",
+						"surface-container-low": "#f2f4f6",
+						"surface-tint": "#005db6",
+						"tertiary-container": "#526262",
+						"secondary-fixed-dim": "#5ddacb",
+						"on-primary": "#ffffff",
+						"on-primary-fixed-variant": "#00468c",
+						"on-tertiary": "#ffffff",
+						"on-tertiary-fixed-variant": "#3a4a49",
+						"on-surface": "#191c1e",
+						"surface-dim": "#d8dadc",
+						"tertiary": "#3a4a4a",
+						"secondary-fixed": "#7cf6e7",
+						"surface-container-highest": "#e0e3e5",
+						"secondary": "#006a62",
+						"surface-bright": "#f7f9fb"
+					},
+					"borderRadius": {
+						"DEFAULT": "0.125rem",
+						"lg": "0.25rem",
+						"xl": "0.5rem",
+						"full": "0.75rem"
+					},
+					"fontFamily": {
+						"headline": ["Manrope"],
+						"body": ["Inter"],
+						"label": ["Inter"]
+					}
+				},
+			},
+		}
+	</script>
+	<style>
+		.material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+		}
+
+		body {
+			font-family: 'Inter', sans-serif;
+			background-color: #f7f9fb;
+			color: #191c1e;
+		}
+
+		h1,
+		h2,
+		h3,
+		.font-headline {
+			font-family: 'Manrope', sans-serif;
+		}
+	</style>
+</head>
+
+<body class="antialiased">
+	<!-- TopNavBar Component -->
+	<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+		<div class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+			<div class="text-2xl font-bold text-blue-800 dark:text-blue-300 tracking-tighter">Laboratorio Precision</div>
+			<div class="hidden md:flex items-center gap-8">
+				<a class="font-manrope font-semibold text-sm tracking-tight text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 dark:border-blue-400 pb-1"
+					href="#">Inicio</a>
+				<a class="font-manrope font-semibold text-sm tracking-tight text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors"
+					href="#">Estudios</a>
+				<a class="font-manrope font-semibold text-sm tracking-tight text-slate-600 dark:text-slate-400 hover:text-blue-600 transition-colors"
+					href="#">Sucursales</a>
+			</div>
+			<div class="flex items-center gap-4">
+				<button
+					class="bg-primary-container text-white px-6 py-2 rounded-xl font-manrope font-semibold text-sm hover:scale-95 active:scale-90 transition-all duration-200">
+					Resultados
+				</button>
+			</div>
+		</div>
+	</nav>
+	<main class="pt-16">
+		<!-- Hero Section: The Clinical Curator -->
+		<section class="relative h-[870px] flex items-center overflow-hidden">
+			<div class="absolute inset-0 z-0">
+				<img alt="Modern Clinical Laboratory" class="w-full h-full object-cover"
+					data-alt="Modern clinical laboratory with high-tech automated diagnostic equipment, bright white surfaces, and blue atmospheric lighting, sterile professional environment"
+					src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4_MgVSYcbMBmCSpBLKhf-rls0xNsAOMLo5XUfF9W4uf90HS8XAHkDCX4NjugWR6y1OObuTQQ1xbPU5ceq-FUnH1n7fzV0Oh_8U1GDsigMXLy8p11FivNl387pocjRBDD9urAw8zNa44LS_fFNF6-Qvu61ZqTEAOP-W67ft4f1KyRnNfsg7uhDeQrSmnGhZHXiw-gsPx_3thh8niYkP6xAopDbxXjXJNzy8pxLokexwphp583AdOvvBouQZaxsCIqqCcZxy_g342k" />
+				<div class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
+			</div>
+			<div class="container mx-auto px-8 relative z-10">
+				<div class="max-w-2xl">
+					<span class="text-secondary font-semibold tracking-widest text-xs uppercase mb-4 block">Bienvenido a la
+						Precisión</span>
+					<h1
+						class="text-display-lg text-primary text-5xl md:text-7xl font-extrabold leading-tight tracking-tighter mb-6">
+						Análisis que <br /> <span class="text-secondary">Definen</span> tu Salud.
+					</h1>
+					<p class="text-on-surface-variant text-lg mb-10 max-w-lg leading-relaxed">
+						Tecnología de última generación y curaduría clínica para proporcionarte resultados exactos y una experiencia
+						humana inigualable.
+					</p>
+					<!-- Search Bar Integrated -->
+					<div class="bg-surface-container-lowest p-2 rounded-full shadow-lg flex items-center gap-2 max-w-md">
+						<span class="material-symbols-outlined ml-4 text-outline" data-icon="search">search</span>
+						<input class="border-none focus:ring-0 flex-grow text-sm bg-transparent"
+							placeholder="Busca estudios (ej. Perfil Lipídico)" type="text" />
+						<button
+							class="bg-primary hover:bg-primary-container text-white px-6 py-3 rounded-full font-semibold transition-all">
+							Buscar
+						</button>
+					</div>
+					<div class="mt-8 flex gap-4">
+						<button
+							class="text-primary font-bold text-sm flex items-center gap-2 hover:translate-x-1 transition-transform">
+							Ver Catálogo Completo <span class="material-symbols-outlined"
+								data-icon="arrow_forward">arrow_forward</span>
+						</button>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Bento Grid Services Section -->
+		<section class="py-24 bg-surface px-8">
+			<div class="container mx-auto">
+				<div class="mb-16 text-center max-w-3xl mx-auto">
+					<h2 class="text-4xl font-bold text-primary tracking-tight mb-4">Servicios de Excelencia</h2>
+					<p class="text-on-surface-variant">Un enfoque curado para cada etapa de tu vida. Desde chequeos rutinarios
+						hasta diagnósticos moleculares complejos.</p>
+				</div>
+				<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+					<!-- Large Card: Análisis Clínicos -->
+					<div
+						class="md:col-span-8 bg-surface-container-low rounded-xl p-10 flex flex-col justify-between group cursor-pointer hover:bg-white transition-all duration-300">
+						<div>
+							<span class="material-symbols-outlined text-primary text-4xl mb-4" data-icon="biotech">biotech</span>
+							<h3 class="text-3xl font-bold mb-4">Análisis Clínicos Generales</h3>
+							<p class="text-on-surface-variant max-w-md">Hematología, química clínica y más de 1,200 parámetros
+								procesados con rigor internacional.</p>
+						</div>
+						<div class="flex justify-between items-end">
+							<ul class="space-y-2 text-sm text-on-surface-variant">
+								<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+									Procesamiento en tiempo real</li>
+								<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+									Verificación por patólogos</li>
+							</ul>
+							<span
+								class="material-symbols-outlined text-outline group-hover:text-primary group-hover:translate-x-2 transition-all"
+								data-icon="chevron_right">chevron_right</span>
+						</div>
+					</div>
+					<!-- Vertical Card: Check-ups -->
+					<div
+						class="md:col-span-4 bg-primary text-white rounded-xl p-10 flex flex-col justify-center text-center overflow-hidden relative">
+						<div class="absolute inset-0 opacity-10">
+							<img alt="Microscope view" class="w-full h-full object-cover"
+								data-alt="Microscopic view of cells in vibrant shades of blue and purple, abstract scientific aesthetic"
+								src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG4mK2w503DdfLcSNRto8QrMQdgw39dUWpUvdulk-VhAEI197mrWUysyoigsgINceaXQXPTJXqRa_sIWp02wV41-0thBJD-Eh0t_1SP2PpriY0RAvDQ4SPMpl9ObMMolEWPJXCVU8RE9GIlWP1fAkVVY9UraZDbqgG52bd4IDSXU8iYTwObVwHIusr2KnurogQREhivFMqbrCigltsqaKUkBwlpFXmlguDzYdCJBz-4KQ-mDkiarWZdrPE-mmyKv5Q9t1qsvu59_o" />
+						</div>
+						<div class="relative z-10">
+							<h3 class="text-2xl font-bold mb-4">Check-ups Integrales</h3>
+							<p class="text-blue-100 text-sm mb-8">Paquetes preventivos adaptados a tu edad y estilo de vida.</p>
+							<button
+								class="bg-secondary text-white w-full py-4 rounded-xl font-bold hover:bg-on-secondary-container transition-colors">
+								Ver Perfiles
+							</button>
+						</div>
+					</div>
+					<!-- Bottom Wide: Resultados -->
+					<div
+						class="md:col-span-5 bg-surface-container-high rounded-xl p-8 flex items-center gap-6 group hover:bg-white transition-all duration-300">
+						<div class="bg-surface p-4 rounded-full">
+							<span class="material-symbols-outlined text-secondary text-3xl" data-icon="cloud_done">cloud_done</span>
+						</div>
+						<div>
+							<h4 class="font-bold text-lg">Resultados en Línea</h4>
+							<p class="text-xs text-on-surface-variant">Consulta tu historial clínico desde cualquier dispositivo.</p>
+						</div>
+					</div>
+					<!-- Bottom Small: Sucursales -->
+					<div
+						class="md:col-span-7 bg-tertiary-fixed rounded-xl p-8 flex items-center justify-between group hover:shadow-lg transition-all duration-300">
+						<div class="flex items-center gap-6">
+							<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="distance">distance</span>
+							<div>
+								<h4 class="font-bold text-lg text-on-tertiary-fixed">Sucursales Cerca de Ti</h4>
+								<p class="text-xs text-on-tertiary-fixed/70">Encuentra la unidad más cercana para tu toma de muestra.
+								</p>
+							</div>
+						</div>
+						<button class="bg-on-tertiary-fixed text-white px-6 py-3 rounded-full text-xs font-bold">Ver Mapa</button>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Why Choose Us: Editorial Authority -->
+		<section class="py-24 bg-white">
+			<div class="container mx-auto px-8">
+				<div class="grid md:grid-cols-2 gap-16 items-center">
+					<div class="relative">
+						<div class="bg-surface-container-low rounded-3xl p-4 rotate-3 scale-95 absolute inset-0 -z-10"></div>
+						<img alt="Diagnostic Lab" class="rounded-2xl shadow-xl w-full aspect-square object-cover"
+							data-alt="Close up of professional hands in blue gloves using a pipette in a modern medical laboratory, high precision atmosphere"
+							src="https://lh3.googleusercontent.com/aida-public/AB6AXuD03JDqovUrWXMU62vsD3ma7QlEhfd4s0LOcdBD9nridrns2KXB2nJNMcnoKVjai8TsaoY4amWkXseIHV8gR9O24BCdDsa06MbU8UqBbsOsyRGoC7_M5b9Y8SnCB-OhiKSmjK5_IZu995RGB7PQHjgI3SgEbXIRX9v2ug1Z5DRFdEhHqLsFSA6cMMViq8VmOm5L0aJ2mBC7OAVNR9ssfyLG_YMfsWpDxusmGwWhXYKiBaVwC6gEpnlYW7CfOYS9BZMzEybaylGZcrY" />
+					</div>
+					<div>
+						<h2 class="text-4xl font-bold text-primary mb-8 tracking-tight">¿Por qué Laboratorio Precision?</h2>
+						<div class="space-y-8">
+							<div class="flex gap-6">
+								<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center">
+									<span class="material-symbols-outlined text-on-secondary-container"
+										data-icon="verified_user">verified_user</span>
+								</div>
+								<div>
+									<h4 class="text-xl font-bold mb-2">Acreditación Internacional</h4>
+									<p class="text-on-surface-variant text-sm">Cumplimos con los estándares de calidad ISO 15189,
+										garantizando la fiabilidad total de cada diagnóstico.</p>
+								</div>
+							</div>
+							<div class="flex gap-6">
+								<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center">
+									<span class="material-symbols-outlined text-on-primary-fixed" data-icon="speed">speed</span>
+								</div>
+								<div>
+									<h4 class="text-xl font-bold mb-2">Resultados en 24 Horas</h4>
+									<p class="text-on-surface-variant text-sm">El 85% de nuestros estudios de rutina se entregan el mismo
+										día, porque tu tranquilidad no puede esperar.</p>
+								</div>
+							</div>
+							<div class="flex gap-6">
+								<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-tertiary-fixed flex items-center justify-center">
+									<span class="material-symbols-outlined text-on-tertiary-fixed"
+										data-icon="psychology">psychology</span>
+								</div>
+								<div>
+									<h4 class="text-xl font-bold mb-2">Curaduría Médica</h4>
+									<p class="text-on-surface-variant text-sm">No solo entregamos números; ofrecemos interpretaciones
+										claras para ayudarte a tomar decisiones informadas.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- Patient Testimonials -->
+		<section class="py-24 bg-surface-container-low">
+			<div class="container mx-auto px-8">
+				<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+					<h2 class="text-4xl font-bold text-primary max-w-md tracking-tight">Confianza que Respaldan Nuestros Pacientes
+					</h2>
+					<div class="flex gap-2">
+						<button
+							class="w-12 h-12 rounded-full border border-outline/20 flex items-center justify-center hover:bg-white transition-all"><span
+								class="material-symbols-outlined" data-icon="west">west</span></button>
+						<button
+							class="w-12 h-12 rounded-full border border-outline/20 flex items-center justify-center hover:bg-white transition-all"><span
+								class="material-symbols-outlined" data-icon="east">east</span></button>
+					</div>
+				</div>
+				<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+					<!-- Testimonial 1 -->
+					<div class="bg-surface-lowest p-8 rounded-2xl shadow-sm">
+						<div class="flex text-secondary mb-6">
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+						</div>
+						<p class="text-on-surface mb-8 italic">"La atención en la sucursal fue excepcional. El proceso de toma de
+							muestra fue indoloro y mis resultados llegaron a mi WhatsApp esa misma tarde."</p>
+						<div class="flex items-center gap-4">
+							<div
+								class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">
+								MC</div>
+							<div>
+								<h5 class="font-bold text-sm">María Cárdenas</h5>
+								<p class="text-xs text-on-surface-variant">Check-up Ejecutivo</p>
+							</div>
+						</div>
+					</div>
+					<!-- Testimonial 2 -->
+					<div class="bg-surface-lowest p-8 rounded-2xl shadow-sm">
+						<div class="flex text-secondary mb-6">
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+						</div>
+						<p class="text-on-surface mb-8 italic">"Soy médico y siempre refiero a mis pacientes aquí. La consistencia
+							en sus valores de referencia y la claridad de sus reportes son de clase mundial."</p>
+						<div class="flex items-center gap-4">
+							<div
+								class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center font-bold text-secondary">
+								JH</div>
+							<div>
+								<h5 class="font-bold text-sm">Dr. Jorge Herrera</h5>
+								<p class="text-xs text-on-surface-variant">Cardiólogo</p>
+							</div>
+						</div>
+					</div>
+					<!-- Testimonial 3 -->
+					<div class="bg-surface-lowest p-8 rounded-2xl shadow-sm">
+						<div class="flex text-secondary mb-6">
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+							<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+						</div>
+						<p class="text-on-surface mb-8 italic">"Excelente buscador de estudios. Pude encontrar lo que necesitaba y
+							agendar mi cita en menos de 3 minutos. Muy eficiente."</p>
+						<div class="flex items-center gap-4">
+							<div
+								class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary">
+								RA</div>
+							<div>
+								<h5 class="font-bold text-sm">Ricardo Anaya</h5>
+								<p class="text-xs text-on-surface-variant">Paciente Recurrente</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- CTA Section -->
+		<section class="py-24 px-8">
+			<div
+				class="container mx-auto bg-primary rounded-3xl p-12 md:p-20 text-center text-white relative overflow-hidden">
+				<div class="absolute top-0 right-0 w-64 h-64 bg-secondary opacity-20 rounded-full blur-3xl -mr-32 -mt-32"></div>
+				<div class="relative z-10 max-w-3xl mx-auto">
+					<h2 class="text-4xl md:text-5xl font-bold mb-6">Toma el Control de tu Salud Hoy</h2>
+					<p class="text-blue-100 mb-10 text-lg">Regístrate para recibir recordatorios de tus chequeos anuales y accede
+						a descuentos exclusivos en perfiles preventivos.</p>
+					<div class="flex flex-col md:flex-row justify-center gap-4">
+						<button
+							class="bg-white text-primary px-10 py-4 rounded-xl font-bold text-lg hover:bg-blue-50 transition-colors">
+							Ver Estudios Destacados
+						</button>
+						<button
+							class="bg-transparent border-2 border-white/30 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition-colors">
+							Contactar con un Asesor
+						</button>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+	<!-- Footer Component -->
+	<footer class="w-full border-t border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-950">
+		<div class="flex flex-col md:flex-row justify-between items-center px-12 py-10 w-full gap-6">
+			<div class="text-lg font-bold text-slate-900 dark:text-white">Laboratorio Precision</div>
+			<div class="flex flex-wrap justify-center gap-8">
+				<a class="font-inter text-xs leading-relaxed text-slate-500 dark:text-slate-400 hover:text-teal-600 hover:underline decoration-teal-500 underline-offset-4 transition-all duration-200"
+					href="#">Privacidad</a>
+				<a class="font-inter text-xs leading-relaxed text-slate-500 dark:text-slate-400 hover:text-teal-600 hover:underline decoration-teal-500 underline-offset-4 transition-all duration-200"
+					href="#">Términos de Servicio</a>
+				<a class="font-inter text-xs leading-relaxed text-slate-500 dark:text-slate-400 hover:text-teal-600 hover:underline decoration-teal-500 underline-offset-4 transition-all duration-200"
+					href="#">Contacto</a>
+				<a class="font-inter text-xs leading-relaxed text-slate-500 dark:text-slate-400 hover:text-teal-600 hover:underline decoration-teal-500 underline-offset-4 transition-all duration-200"
+					href="#">Preguntas Frecuentes</a>
+			</div>
+			<p class="font-inter text-xs leading-relaxed text-slate-500 dark:text-slate-400 opacity-80">© 2024 Laboratorio
+				Precision. Todos los derechos reservados.</p>
+		</div>
+	</footer>
+</body>
+
+</html>
